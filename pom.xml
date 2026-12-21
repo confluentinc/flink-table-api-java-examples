@@ -20,7 +20,7 @@
         <spotless.version>3.12.0</spotless.version>
         <junit.version>5.14.5</junit.version>
         <assertj.version>3.27.7</assertj.version>
-        <surefire.version>3.6.1</surefire.version>
+        <surefire.version>3.7.0</surefire.version>
     </properties>
 
     <repositories>
